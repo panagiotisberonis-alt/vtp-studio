@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://panagiotisberonis-alt.github.io/vtp-studio/sitemap.xml
